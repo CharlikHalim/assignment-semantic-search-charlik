@@ -1,4 +1,4 @@
-# Individual Assignment 3 — Semantic Search & LLM Application
+# Semantic Search & LLM Application
 
 AI Engineering Bootcamp: prototype customer service berbasis FAQ e-commerce yang membangun pipeline **ingest → embed → store → retrieve → generate**.
 
