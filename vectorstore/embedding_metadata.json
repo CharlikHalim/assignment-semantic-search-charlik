@@ -1,0 +1,6 @@
+{
+  "sha256": "8c7bd6acb3271032790a422c0a86c2fbd867e7782ad567de5b3d3a8f64d5cd05",
+  "model": "gemini-embedding-001",
+  "dimension": 768,
+  "count": 59
+}
